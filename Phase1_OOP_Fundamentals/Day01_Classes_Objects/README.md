@@ -276,5 +276,18 @@ See `exercises.py` for today's practice problems (4 exercises, easy → hard).
 
 ---
 
+## Guided Practice (locked, one at a time)
+
+Three progressive exercises for this day: warm-up, core, stretch. Each has a story, design questions to think about first, and hints revealed one by one. The next one unlocks only when your solution passes the checks.
+
+```bash
+cd Phase1_OOP_Fundamentals/Day01_Classes_Objects
+python practice.py          # unlock / show the current exercise
+python practice.py hint     # one hint at a time
+python practice.py check    # run the checks
+```
+
+---
+
 ## Next Up
 **Day 2: Constructors & Variables** — The proper way to set attributes on creation using `__init__`, and the difference between instance variables (per-object) and class variables (shared by all).

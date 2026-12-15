@@ -356,6 +356,19 @@ ClickHouse / Cassandra (high write throughput)
 
 ---
 
+## Guided Practice (locked, one at a time)
+
+Three progressive exercises for this day: warm-up, core, stretch. Each has a story, design questions to think about first, and hints revealed one by one. The next one unlocks only when your solution passes the checks.
+
+```bash
+cd Phase4_HLD_Intro/Day28_Caching_LoadBalancing
+python practice.py          # unlock / show the current exercise
+python practice.py hint     # one hint at a time
+python practice.py check    # run the checks
+```
+
+---
+
 ## Next Up
 
 **Day 29: Message Queues & APIs** — Kafka, RabbitMQ, async communication patterns, REST vs GraphQL, and API gateway design.

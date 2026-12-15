@@ -292,5 +292,18 @@ See `exercises.py` for today's practice problems.
 
 ---
 
+## Guided Practice (locked, one at a time)
+
+Three progressive exercises for this day: warm-up, core, stretch. Each has a story, design questions to think about first, and hints revealed one by one. The next one unlocks only when your solution passes the checks.
+
+```bash
+cd Phase2_Advanced_Python/Day11_Composition_vs_Inheritance
+python practice.py          # unlock / show the current exercise
+python practice.py hint     # one hint at a time
+python practice.py check    # run the checks
+```
+
+---
+
 ## Next Up
 **Day 12: SOLID Principles** — The 5 guiding rules of good OOP design, explained with real examples. These are the foundation for everything in system design interviews.

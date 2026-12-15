@@ -320,5 +320,18 @@ See `exercises.py` for today's practice problems.
 
 ---
 
+## Guided Practice (locked, one at a time)
+
+Three progressive exercises for this day: warm-up, core, stretch. Each has a story, design questions to think about first, and hints revealed one by one. The next one unlocks only when your solution passes the checks.
+
+```bash
+cd Phase1_OOP_Fundamentals/Day09_Magic_Methods
+python practice.py          # unlock / show the current exercise
+python practice.py hint     # one hint at a time
+python practice.py check    # run the checks
+```
+
+---
+
 ## Next Up
 **Day 10: Properties, Getters & Setters** — The Pythonic way to control attribute access with `@property`, `@setter`, and `@deleter` — cleaner than writing `get_x()` and `set_x()` methods.

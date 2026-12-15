@@ -623,6 +623,19 @@ The Library shouldn't know about console output, email, or SMS. Injecting observ
 
 ---
 
+## Guided Practice (locked, one at a time)
+
+Three progressive exercises for this day: warm-up, core, stretch. Each has a story, design questions to think about first, and hints revealed one by one. The next one unlocks only when your solution passes the checks.
+
+```bash
+cd Phase3_LLD/Day20_Library_Management
+python practice.py          # unlock / show the current exercise
+python practice.py hint     # one hint at a time
+python practice.py check    # run the checks
+```
+
+---
+
 ## Next Up
 
 **Day 21: Hotel Booking System** — Rooms, reservations, check-in/check-out, room service, and billing.
