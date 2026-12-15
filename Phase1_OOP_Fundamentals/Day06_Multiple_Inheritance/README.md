@@ -284,5 +284,18 @@ See `exercises.py` for today's practice problems.
 
 ---
 
+## Guided Practice (locked, one at a time)
+
+Three progressive exercises for this day: warm-up, core, stretch. Each has a story, design questions to think about first, and hints revealed one by one. The next one unlocks only when your solution passes the checks.
+
+```bash
+cd Phase1_OOP_Fundamentals/Day06_Multiple_Inheritance
+python practice.py          # unlock / show the current exercise
+python practice.py hint     # one hint at a time
+python practice.py check    # run the checks
+```
+
+---
+
 ## Next Up
 **Day 7: Polymorphism & Duck Typing** — How to write code that works with many different types through a shared interface — the core of flexible system design.

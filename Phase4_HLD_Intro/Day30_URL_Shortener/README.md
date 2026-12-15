@@ -490,13 +490,30 @@ When walking through this in an interview:
 
 ---
 
+## Guided Practice (locked, one at a time)
+
+Three progressive exercises for this day: warm-up, core, stretch. Each has a story, design questions to think about first, and hints revealed one by one. The next one unlocks only when your solution passes the checks.
+
+```bash
+cd Phase4_HLD_Intro/Day30_URL_Shortener
+python practice.py          # unlock / show the current exercise
+python practice.py hint     # one hint at a time
+python practice.py check    # run the checks
+```
+
+---
+
 ## What's Next?
 
 You now have the foundation. Keep going:
 
-1. **Practice LLD:** Design 5 more systems (movie booking, food delivery, Uber, WhatsApp, Instagram)
+0. **Continue to Phase 5 and 6 in this repository:**
+   - **Phase 5: Advanced LLD** (Days 31–35): concurrency, LRU cache & rate limiter, movie ticket booking, notification system, ride sharing. Start at `Phase5_Advanced_LLD/Day31_Concurrency/README.md`
+   - **Phase 6: HLD Deep Dives** (Days 36–40): consistent hashing & replication, distributed transactions, news feed, chat, and a payment-system capstone
 
-2. **Practice HLD:** Design at scale: Twitter feed, Netflix, Google Drive, YouTube
+1. **Practice LLD:** Design more systems (food delivery, inventory management, online auction)
+
+2. **Practice HLD:** Design at scale: Netflix, Google Drive, YouTube
 
 3. **Study resources:**
    - "Designing Data-Intensive Applications" by Martin Kleppmann

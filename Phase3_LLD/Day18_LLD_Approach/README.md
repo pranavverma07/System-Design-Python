@@ -252,5 +252,18 @@ Test Scenarios
 
 ---
 
+## Guided Practice (locked, one at a time)
+
+Three progressive exercises for this day: warm-up, core, stretch. Each has a story, design questions to think about first, and hints revealed one by one. The next one unlocks only when your solution passes the checks.
+
+```bash
+cd Phase3_LLD/Day18_LLD_Approach
+python practice.py          # unlock / show the current exercise
+python practice.py hint     # one hint at a time
+python practice.py check    # run the checks
+```
+
+---
+
 ## Next Up
 **Day 19: Parking Lot System** — Your first complete LLD. We'll design and code a full parking lot system from scratch applying everything you've learned.

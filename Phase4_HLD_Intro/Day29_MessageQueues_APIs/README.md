@@ -407,6 +407,19 @@ With webhooks:
 
 ---
 
+## Guided Practice (locked, one at a time)
+
+Three progressive exercises for this day: warm-up, core, stretch. Each has a story, design questions to think about first, and hints revealed one by one. The next one unlocks only when your solution passes the checks.
+
+```bash
+cd Phase4_HLD_Intro/Day29_MessageQueues_APIs
+python practice.py          # unlock / show the current exercise
+python practice.py hint     # one hint at a time
+python practice.py check    # run the checks
+```
+
+---
+
 ## Next Up
 
 **Day 30: End-to-End URL Shortener Design** — Design a real system from scratch using everything you've learned: LLD, HLD, databases, caching, and APIs.

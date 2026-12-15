@@ -69,6 +69,28 @@ Understand distributed systems and scalability.
 | 29 | Message Queues & APIs | REST, async messaging |
 | 30 | End-to-End: URL Shortener | Full HLD walkthrough |
 
+### Phase 5: Advanced LLD (Days 31–35)
+Concurrency-aware designs: the problems interviewers ask once you know the basics.
+
+| Day | Topic | Key Concept |
+|-----|-------|-------------|
+| 31 | Concurrency for OOP Design | Locks, lock ordering, Condition, optimistic concurrency |
+| 32 | LRU/LFU Cache & Rate Limiter | O(1) data-structure design, pluggable algorithms |
+| 33 | Movie Ticket Booking | Seat holds with TTL, all-or-nothing, no double booking |
+| 34 | Notification System | Channels, preference routing, retries + DLQ |
+| 35 | Ride Sharing | Trip state machine, matching strategies, surge pricing |
+
+### Phase 6: HLD Deep Dives (Days 36–40)
+Build the distributed-systems mechanisms yourself, in Python.
+
+| Day | Topic | Key Concept |
+|-----|-------|-------------|
+| 36 | Consistent Hashing & Replication | Hash ring, vnodes, leader-follower, quorums |
+| 37 | Distributed Transactions | 2PC, sagas, transactional outbox |
+| 38 | News Feed | Fan-out on write/read, heap merge, celebrity problem |
+| 39 | Chat System | Sequencing, presence, offline sync with cursors |
+| 40 | Payment System (Capstone) | Double-entry ledger, idempotent PSP calls, reconciliation |
+
 ---
 
 ## How to Use This Bootcamp
@@ -77,10 +99,58 @@ Understand distributed systems and scalability.
 For each day:
   1. Open  Phase*/DayXX_Topic/README.md
   2. Read everything — run every code example yourself
-  3. Open  Phase*/DayXX_Topic/exercises.py
-  4. Solve all exercises before checking the solutions
-  5. Only move to the next day when you feel solid
+  3. Run   python practice.py   inside the day folder (guided practice, below)
+  4. Solve the unlocked exercise, use hints only when stuck, run the checks
+  5. Compare with the unlocked reference solution, then move on to the next exercise
+  6. Only move to the next day when you feel solid
 ```
+
+---
+
+## 🔒 Guided Practice: One Exercise at a Time
+
+Every day folder (Days 1–40) has **3 locked exercises** that build on each other:
+a warm-up, a core problem, and a stretch problem. Only **one exercise is unlocked
+at a time**. You unlock the next one by making all of the current one's checks pass.
+
+Each exercise file contains:
+- **CONCEPT**: the single idea the exercise trains
+- **STORY & TASK**: a realistic scenario and the exact spec
+- **THINK BEFORE YOU CODE**: design questions to answer before typing
+- a **starter** with the class skeletons and a runnable demo
+
+Hints are revealed **one at a time**, from a gentle nudge to almost the answer. When
+you pass, the reference solution is unlocked together with a **KEY INSIGHT**: the
+design lesson to take away.
+
+### Commands
+
+From a day folder (for example `cd Phase1_OOP_Fundamentals/Day01_Classes_Objects`):
+
+```bash
+python practice.py           # show status / unlock the current exercise
+python practice.py check     # run the checks on your solution
+python practice.py hint      # reveal the next hint (3 per exercise)
+python practice.py reset     # start the day over (your files are backed up)
+```
+
+From the repository root:
+
+```bash
+python practice.py           # dashboard for all 40 days
+python practice.py next      # jump to your next unfinished exercise
+python practice.py start 7   # open Day 7
+python practice.py check 7   # check Day 7's current exercise
+python practice.py hint 7    # next hint for Day 7
+```
+
+- Your work goes in `DayXX_*/practice/exNN_*.py`; unlocked solutions go to `practice/solutions/`
+- Progress is saved in `.practice_progress.json` at the repository root
+- Exercises are stored in an encoded `practice/exercises.vault`. This is an **honor-system
+  lock**, not encryption: the point is to keep you from peeking by accident, not to stop you
+- Checks run in a separate process with a timeout, so an infinite loop or deadlock just
+  fails the check
+- No dependencies: standard library only, Python 3.8+
 
 ### Suggested Daily Schedule
 | Block | Time | Activity |
@@ -96,11 +166,14 @@ For each day:
 ```
 System_Design_Python/
 ├── README.md                          ← You are here
+├── practice.py                        ← Guided practice engine (dashboard, checks, hints)
 │
 ├── Phase1_OOP_Fundamentals/
 │   ├── Day01_Classes_Objects/
 │   │   ├── README.md                  ← Full concept explanation
-│   │   └── exercises.py               ← Practice problems + solutions
+│   │   ├── exercises.py               ← Classic practice problems (Phases 1–2)
+│   │   ├── practice.py                ← Guided practice launcher for this day
+│   │   └── practice/                  ← Locked exercises, your work, unlocked solutions
 │   ├── Day02_Constructors_Variables/
 │   ├── Day03_Methods/
 │   ├── Day04_Encapsulation/
@@ -123,19 +196,33 @@ System_Design_Python/
 ├── Phase3_LLD/
 │   ├── Day18_LLD_Approach/
 │   ├── Day19_Parking_Lot/
-│   ├── Day20_Library_System/
+│   ├── Day20_Library_Management/
 │   ├── Day21_Hotel_Booking/
 │   ├── Day22_ATM_System/
 │   ├── Day23_Chess_Game/
 │   ├── Day24_Elevator_System/
 │   └── Day25_LLD_Review/
 │
-└── Phase4_HLD_Intro/
-    ├── Day26_Scalability_Basics/
-    ├── Day27_Databases/
-    ├── Day28_Caching_LoadBalancing/
-    ├── Day29_MessageQueues_APIs/
-    └── Day30_URL_Shortener/
+├── Phase4_HLD_Intro/
+│   ├── Day26_Scalability_Basics/
+│   ├── Day27_Databases/
+│   ├── Day28_Caching_LoadBalancing/
+│   ├── Day29_MessageQueues_APIs/
+│   └── Day30_URL_Shortener/
+│
+├── Phase5_Advanced_LLD/
+│   ├── Day31_Concurrency/
+│   ├── Day32_LRU_Cache_Rate_Limiter/
+│   ├── Day33_Movie_Ticket_Booking/
+│   ├── Day34_Notification_System/
+│   └── Day35_Ride_Sharing/
+│
+└── Phase6_HLD_Deep_Dives/
+    ├── Day36_Consistent_Hashing_Replication/
+    ├── Day37_Distributed_Transactions/
+    ├── Day38_News_Feed/
+    ├── Day39_Chat_System/
+    └── Day40_Payment_System/
 ```
 
 ---
@@ -203,6 +290,22 @@ Track your progress by checking off each day. Honest checkmarks only — put a c
 - [ ] Day 29 — Message Queues & APIs
 - [ ] Day 30 — URL Shortener (End-to-End)
 
+### Phase 5: Advanced LLD
+- [ ] Day 31 — Concurrency for OOP Design
+- [ ] Day 32 — LRU/LFU Cache & Rate Limiter
+- [ ] Day 33 — Movie Ticket Booking
+- [ ] Day 34 — Notification System
+- [ ] Day 35 — Ride Sharing
+
+### Phase 6: HLD Deep Dives
+- [ ] Day 36 — Consistent Hashing & Replication
+- [ ] Day 37 — Distributed Transactions
+- [ ] Day 38 — News Feed
+- [ ] Day 39 — Chat System
+- [ ] Day 40 — Payment System (Capstone)
+
+> Tip: `python practice.py` at the repository root shows your real progress from the guided exercises.
+
 ---
 
 ## Quick Reference: Design Patterns
@@ -257,41 +360,42 @@ Every large system is assembled from these components. Know them cold.
 
 ---
 
-## LLD Practice Problems (Beyond Day 30)
+## LLD Practice Problems (Beyond Day 40)
 
-After completing the bootcamp, practice these to stay sharp:
+After completing the bootcamp, practice these to stay sharp (movie booking, ride sharing,
+notifications, LRU cache and rate limiting are covered in Phase 5):
 
 | System | Key challenges |
 |--------|---------------|
-| **Movie Ticket Booking** | Seat locking, concurrent bookings, show schedules |
 | **Food Delivery App** | Order states, driver assignment, real-time tracking |
-| **Ride Sharing (Uber)** | Driver matching, surge pricing, trip state machine |
-| **Social Media Feed** | Fan-out on write vs read, content ranking |
 | **Inventory Management** | Stock alerts, multi-warehouse, reservations |
 | **Online Code Judge** | Sandboxed execution, test case management |
-| **Notification System** | Multiple channels (SMS/email/push), retry logic |
-| **Cache (like LeetCode 146)** | LRU eviction, O(1) get and put |
-| **Rate Limiter** | Sliding window, token bucket, distributed |
 | **Distributed Task Queue** | Priority queues, retry, dead-letter |
+| **Splitwise** | Expense splits, debt simplification (warm-up in Day 25) |
+| **Snake & Ladder / Tic-Tac-Toe** | Turn handling, board abstractions, extensibility |
+| **Vending Machine v2** | Multiple currencies, inventory restock, audit log |
+| **Meeting Room Scheduler** | Interval overlap, recurring events, conflicts |
+| **Logging Framework** | Levels, appenders (Chain of Responsibility), formatters |
+| **Online Auction** | Bidding concurrency, auction end, sniping protection |
 
 **For each:** Apply the 5-step framework (Requirements → Entities → Relationships → Methods → Patterns). Time yourself: 30 minutes end-to-end.
 
 ---
 
-## HLD Practice Problems (Beyond Day 30)
+## HLD Practice Problems (Beyond Day 40)
 
 | System | Scale challenge |
 |--------|----------------|
-| **Twitter / X** | Fan-out to millions, feed ranking |
+| **Twitter / X** | Fan-out to millions, feed ranking (mechanics in Day 38) |
 | **Instagram** | Media storage, CDN, following graph |
-| **WhatsApp** | Message delivery guarantees, end-to-end encryption |
+| **WhatsApp** | Message delivery guarantees, end-to-end encryption (mechanics in Day 39) |
 | **Google Drive** | File chunking, sync, conflict resolution |
 | **YouTube** | Video transcoding pipeline, adaptive bitrate |
 | **Google Maps** | Graph routing, real-time traffic, geospatial index |
 | **Zoom / Video Call** | WebRTC, low latency, packet loss |
-| **Distributed Cache (Redis clone)** | Consistent hashing, replication |
+| **Distributed Cache (Redis clone)** | Consistent hashing, replication (mechanics in Day 36) |
 | **Search Engine** | Crawler, inverted index, ranking |
-| **Payment System** | Idempotency, double-spend prevention, settlement |
+| **Ticketmaster at launch** | Virtual waiting room, hot-key contention (builds on Day 33) |
 
 **For each:** Estimate QPS/storage, draw the architecture, identify the 3 hardest parts, deep-dive on one of them.
 
@@ -362,7 +466,7 @@ System design interviews are conversations. Practice explaining your design whil
 
 ---
 
-## Recommended Resources (After Day 30)
+## Recommended Resources (After Day 40)
 
 ### Books
 | Book | What you'll get |
@@ -460,7 +564,7 @@ class BankAccount:
         self._balance = value
 
 # Type hints (use everywhere)
-from typing import Optional, list
+from typing import Optional  # use built-in list[...] / dict[...] on Python 3.9+
 
 def find_user(user_id: str) -> Optional[dict]:
     ...
