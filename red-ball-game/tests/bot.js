@@ -35,7 +35,9 @@ export function createBot() {
       // On it: hold still until the far side is in range.
       if (onMover && world.terrain.heightAt(b.x + 200) === null) {
         right = jump = false;
-        left = b.vx > b.ground.vx + 20;
+        const off = b.x - (b.ground.x + b.ground.w * 0.6), drift = b.vx - b.ground.vx;
+        left = drift > 20 && off > -30;
+        right = off < -15 && drift < 90; // shuffle to the middle
       }
       if (ahead !== null && ahead < y - 14 && Math.abs(b.vx) < 260 && ahead > y - 150) jump = true;
       if (world.spikes.some((s) => s.x - b.x > 0 && s.x - b.x < 85)) jump = true;
